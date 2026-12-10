@@ -19,6 +19,7 @@ If GitHub fails to preview or open the notebook, you can download it directly us
 [Download Pix2Pix-Satellite-to-Map.ipynb](https://raw.githubusercontent.com/aminpouyafar/Pix2Pix-Satellite-to-Map/refs/heads/main/Pix2Pix-Satellite-to-Map.ipynb)
 
 After downloading, open the `.ipynb` file using Jupyter Notebook or Visual Studio Code.
+
 **Note:** If the file opens as raw JSON in your browser, right-click the download link and select **"Save link as..."** to save it as an `.ipynb` file.
 
 
