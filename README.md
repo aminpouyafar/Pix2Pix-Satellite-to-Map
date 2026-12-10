@@ -19,6 +19,7 @@ If GitHub fails to preview or open the notebook, you can download it directly us
 [Download Pix2Pix-Satellite-to-Map.ipynb](https://raw.githubusercontent.com/aminpouyafar/Pix2Pix-Satellite-to-Map/refs/heads/main/Pix2Pix-Satellite-to-Map.ipynb)
 
 After downloading, open the `.ipynb` file using Jupyter Notebook or Visual Studio Code.
+**Note:** If the file opens as raw JSON in your browser, right-click the download link and select **"Save link as..."** to save it as an `.ipynb` file.
 
 
 ## Dataset
@@ -64,6 +65,6 @@ Install the required packages:
 pip install torch torchvision datasets pillow matplotlib numpy scikit-image
 ```
 
-Open `Pix2Pix_Satellite_To_Map.ipynb` and run the cells in order. The dataset is loaded through Hugging Face `datasets`.
+Open `Pix2Pix-Satellite-to-Map.ipynb` and run the cells in order. The dataset is loaded through Hugging Face `datasets`.
 
 **Note:** The dataset is not included in this repository. A CUDA-capable GPU is recommended for training, although the notebook can also run on CPU (more slowly).
