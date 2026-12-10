@@ -11,6 +11,16 @@ A **conditional GAN (Pix2Pix)** project that learns to generate 2D map images fr
 
 The notebook covers dataset preparation, model implementation, training for 200 epochs, generated-image snapshots during training, loss visualization, and final test evaluation.
 
+
+## 📥 Download Notebook
+
+If GitHub fails to preview or open the notebook, you can download it directly using the link below:
+
+[Download Pix2Pix-Satellite-to-Map.ipynb](https://raw.githubusercontent.com/aminpouyafar/Pix2Pix-Satellite-to-Map/refs/heads/main/Pix2Pix-Satellite-to-Map.ipynb)
+
+After downloading, open the `.ipynb` file using Jupyter Notebook or Visual Studio Code.
+
+
 ## Dataset
 
 [Hugging Face – huggan/maps](https://huggingface.co/datasets/huggan/maps)
